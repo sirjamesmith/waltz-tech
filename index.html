@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Waltz Technology - 2026 IT Support, Computer Maintenance, Networking and Cybersecurity Services">
+<title>Waltz Technology | IT Support & Cybersecurity</title>
+<link rel="icon" type="image/svg+xml" href="waltz-logo.svg">
+<style>
+:root{--blue:#0757b8;--dark:#08264d;--light:#eef6ff;--cyan:#16a9e8;--text:#172033;--muted:#667085;--white:#fff;--border:#dbe5f0;--success:#159957}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--text);background:#f7faff;line-height:1.6}::selection{background:#b9e5ff;color:#08264d}nav{backdrop-filter:blur(12px)}.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0757b82b}.card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px #08264d14}
+a{text-decoration:none;color:inherit}.topbar{background:var(--dark);color:#fff;padding:8px 5%;font-size:14px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:14px 5%;box-shadow:0 2px 12px #001b3a12}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:900;color:var(--blue);letter-spacing:.3px}.logo span{color:var(--dark)}.logo img{width:42px;height:42px;object-fit:contain}.logo-word{line-height:1.1}.logo-word small{display:block;font-size:10px;letter-spacing:2px;color:#64748b;margin-top:4px}
+.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{font-weight:600;font-size:14px}.btn{border:0;border-radius:10px;padding:12px 18px;background:var(--blue);color:#fff;font-weight:800;cursor:pointer;display:inline-block}.btn.alt{background:#e9f3ff;color:var(--blue)}.btn.dark{background:var(--dark)}
+.menu{display:none;font-size:25px;cursor:pointer}
+.hero{padding:80px 5%;background:linear-gradient(135deg,#eaf5ff,#fff 50%,#edf9ff);display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}
+.badge{display:inline-block;background:#dceeff;color:var(--blue);padding:7px 12px;border-radius:50px;font-weight:800;font-size:13px}.hero h1{font-size:clamp(38px,5vw,65px);line-height:1.06;margin:16px 0;color:var(--dark)}.hero h1 span{color:var(--blue)}.hero p{font-size:18px;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.hero-card{background:#fff;border:1px solid var(--border);border-radius:20px;padding:28px;box-shadow:0 20px 50px #064a8a18}.shield{font-size:58px}.metric{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--border)}.metric:last-child{border:0}
+section{padding:70px 5%}.section-head{text-align:center;max-width:760px;margin:0 auto 38px}.section-head h2{font-size:35px;color:var(--dark);margin:0 0 10px}.section-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px;box-shadow:0 8px 25px #08264d0b}.card h3{margin:8px 0;color:var(--dark)}.icon{font-size:30px}.card p{color:var(--muted);font-size:14px}
+.services .card{position:relative}.check{position:absolute;right:20px;top:20px}.service-price{font-size:14px;color:var(--blue);font-weight:800}
+.darksec{background:var(--dark);color:#fff}.darksec .section-head h2,.darksec h3{color:#fff}.darksec .section-head p,.darksec .card p{color:#c8d5e6}.darksec .card{background:#0d3564;border-color:#1c4d83}
+.tool{background:#fff;border:1px solid var(--border);border-radius:18px;padding:26px}.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-size:13px;font-weight:800;color:var(--dark)}input,select,textarea{width:100%;padding:12px 13px;margin-top:6px;border:1px solid #cbd7e6;border-radius:9px;font:inherit;background:#fff}textarea{min-height:110px;resize:vertical}.full{grid-column:1/-1}
+.quote{background:linear-gradient(135deg,#0757b8,#08264d);color:#fff;border-radius:18px;padding:28px;min-height:100%}.quote h3{font-size:25px}.quote-total{font-size:40px;font-weight:900;margin:15px 0}.quote small{color:#c9ddf5}
+.result{margin-top:16px;padding:15px;border-radius:10px;background:#edf8f1;color:#11683d;display:none}.progress{height:10px;background:#dfe9f5;border-radius:20px;overflow:hidden}.progress i{display:block;height:100%;width:0;background:var(--blue);transition:.3s}
+.faq{max-width:850px;margin:auto}.faq details{background:#fff;border:1px solid var(--border);padding:18px 20px;border-radius:10px;margin-bottom:10px}.faq summary{font-weight:800;cursor:pointer}
+footer{background:#061a35;color:#c7d5e7;padding:45px 5% 20px}.footergrid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}.footer-title{color:#fff;font-size:18px;font-weight:900}.copy{border-top:1px solid #29405e;margin-top:30px;padding-top:18px;font-size:13px}
+.float{position:fixed;right:20px;bottom:20px;z-index:30;border-radius:50px;padding:14px 20px;background:#20b75a;color:#fff;font-weight:900;box-shadow:0 10px 25px #0003}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.grid,.tool-grid,.footergrid{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--border)}.navlinks.show{display:flex}.menu{display:block}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}}
+</style>
+
+<style>
+/* Waltz Technology premium refresh */
+:root{--blue:#1769e8;--dark:#071a36;--cyan:#37c5f4;--light:#f3f7ff;--border:#e2eaf5}
+body{background:#f8faff;font-family:Inter,"Segoe UI",Arial,sans-serif}
+.topbar{background:#06152d;padding:10px 6%;font-size:12px;letter-spacing:.25px}
+nav{padding:16px 6%;box-shadow:0 8px 28px #071a3609}
+.logo img{width:48px;height:48px;filter:drop-shadow(0 5px 8px #1769e825)}
+.logo{font-size:20px;letter-spacing:1px}.logo-word small{letter-spacing:2.5px;font-size:9px}
+.navlinks a:not(.btn){color:#33445f;transition:color .2s}.navlinks a:not(.btn):hover{color:var(--blue)}
+.btn{background:linear-gradient(135deg,#1769e8,#0d51bd);border-radius:12px;padding:13px 20px;box-shadow:0 8px 20px #1769e826;transition:all .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px #1769e83b}.btn.alt{box-shadow:none}
+.hero{position:relative;overflow:hidden;padding:100px 6%;background:radial-gradient(circle at 85% 20%,#d6efff 0,transparent 30%),linear-gradient(135deg,#f0f6ff,#fff 60%,#eaf8ff)}
+.hero:before{content:"";position:absolute;width:480px;height:480px;border:1px solid #1769e81a;border-radius:50%;right:-150px;bottom:-280px;box-shadow:0 0 0 55px #1769e806,0 0 0 110px #1769e804}
+.hero>div,.hero-card{position:relative;z-index:1}.badge{background:#e1efff;border:1px solid #c9e1ff;color:#1456b7;letter-spacing:1px;font-size:11px}
+.hero h1{letter-spacing:-2px;font-size:clamp(42px,5.5vw,76px)}.hero h1 span{background:linear-gradient(90deg,#1769e8,#19a9db);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:17px;line-height:1.85}.hero-card{border:1px solid #e2ebf7;border-radius:24px;padding:32px;box-shadow:0 30px 80px #092a5712}.shield{display:inline-flex;width:78px;height:78px;align-items:center;justify-content:center;background:linear-gradient(135deg,#e5f3ff,#effbff);border-radius:22px;font-size:42px}.hero-card h2{font-size:23px;color:#071a36}.metric{font-size:14px;color:#43536b;padding:15px 0}.metric span{color:#168a66;font-weight:900}
+section{padding:82px 6%}.section-head h2{font-size:clamp(28px,3.5vw,42px);letter-spacing:-1px}.section-head p{line-height:1.8}
+.card{border-radius:20px;padding:28px;border-color:#e5edf7;box-shadow:0 12px 35px #0b285008}.card h3{font-size:19px}.card:hover{border-color:#c8dcfb;box-shadow:0 20px 45px #0b285014}
+.darksec{background:linear-gradient(135deg,#06172f,#0a2d59);position:relative;overflow:hidden}.darksec:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 10%,#1769e82b,transparent 35%);pointer-events:none}.darksec>*{position:relative}
+.tool{border-radius:22px;border-color:#e2eaf5;box-shadow:0 15px 45px #092a5708;padding:30px}.quote{background:linear-gradient(145deg,#1769e8,#08224b);box-shadow:0 20px 45px #1769e826;border-radius:22px}
+input,select,textarea{border-color:#d5e0ee;border-radius:11px;transition:border .2s,box-shadow .2s}input:focus,select:focus,textarea:focus{outline:none;border-color:#5c9cf3;box-shadow:0 0 0 4px #1769e814}
+.faq details{border-color:#e4ebf5;border-radius:13px;padding:20px 22px}.faq summary{color:#102b50}.faq details[open]{border-color:#bcd6fa}
+.float{background:linear-gradient(135deg,#20bf69,#0b9a50);box-shadow:0 14px 35px #0b9a5040;transition:transform .2s}.float:hover{transform:translateY(-4px)}
+footer{background:#041329;padding:55px 6% 22px}.footergrid{gap:45px}.footer-title{letter-spacing:.4px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}.hero>div:first-child{animation:rise .7s ease both}.hero-card{animation:rise .8s .12s ease both}
+@media(max-width:850px){.hero{padding:65px 6%}.hero h1{letter-spacing:-1.4px}section{padding:65px 6%}.hero-card{padding:24px}.navlinks{box-shadow:0 18px 30px #071a3610}.topbar{justify-content:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+
+<style>
+/* New Waltz Technology brand and office hero */
+.hero{min-height:650px;position:relative;isolation:isolate;overflow:hidden;grid-template-columns:1.1fr .9fr;gap:5%;padding:100px 7%;background:#071a36 url('assets/waltz-tech-office.jpg') center 48%/cover no-repeat;color:#fff}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,16,36,.94) 0%,rgba(5,25,54,.83) 44%,rgba(5,25,54,.48) 100%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(4,16,36,.22),transparent 45%)}
+.hero h1{color:#fff;text-shadow:0 4px 25px #00112b66}.hero h1 span{background:linear-gradient(90deg,#62dcff,#7daaff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#e0eaf8;max-width:610px}.hero .badge{background:#ffffff18;border:1px solid #8acbff75;color:#bdeaff;backdrop-filter:blur(8px)}
+.hero-card{background:rgba(6,24,49,.82);border:1px solid #b5dcff4a;color:#fff;backdrop-filter:blur(16px);box-shadow:0 25px 70px #00132d80}.hero-card h2{color:#fff}.metric{color:#e4eefb;border-color:#ffffff26}.metric span{color:#60e5b3}.shield{background:linear-gradient(135deg,#ffffff24,#3a9cff32);border:1px solid #a7d9ff55}
+.logo{gap:12px}.logo img{width:54px;height:54px;filter:drop-shadow(0 5px 12px #1769e83b)}.logo-word{color:#071a36!important;font-weight:900;letter-spacing:1.1px}.logo-word>span{color:#1769e8!important}.logo-word small{color:#65758d!important}
+.topbar{background:#041329}.btn.alt{background:#fff;color:#1259c5}.hero .btn.alt{background:#ffffffed;color:#104c9c}
+@media(max-width:850px){.hero{min-height:auto;padding:76px 6%;background-position:58% center}.hero::before{background:linear-gradient(90deg,rgba(4,16,36,.94),rgba(5,25,54,.78))}.hero-card{margin-top:12px}}
+</style>
+
+</head>
+<body>
+<div class="topbar"><div>IT SUPPORT  •  NETWORKING  •  CYBERSECURITY</div><div>☎ 08155575918 &nbsp; | &nbsp; 08100734919</div></div>
+
+<nav>
+<a class="logo" href="#home"><img src="waltz-logo.svg" alt="Waltz Technology logo"><span class="logo-word">WALTZ <span>TECHNOLOGY</span><small>IT • SUPPORT • SECURITY</small></span></a>
+<div class="menu" onclick="document.querySelector('.navlinks').classList.toggle('show')">☰</div>
+<div class="navlinks">
+<a href="#services">Services</a><a href="#packages">Packages</a><a href="#tools">Client Tools</a><a href="#security">Security Check</a><a href="#dashboard">Client Hub</a><a href="#faq">FAQ</a>
+<a class="btn" href="#contact">Request Support</a>
+</div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+<div>
+<span class="badge">TECHNOLOGY THAT KEEPS BUSINESS MOVING</span>
+<h1>Technology You Can<br><span>Rely On. Every Day.</span></h1>
+<p>Waltz Technology delivers dependable IT support, computer maintenance, networking and cybersecurity solutions that help businesses work smarter, stay connected and protect what matters.</p>
+<div class="actions"><a class="btn" href="#tools">Build Your Service Plan</a><a class="btn alt" href="#security">Run Security Check</a></div>
+</div>
+<div class="hero-card">
+<div class="shield">🛡️</div><h2>IT & Cybersecurity Support</h2>
+<div class="metric"><b>Computer Support</b><span>✓</span></div>
+<div class="metric"><b>Network Support</b><span>✓</span></div>
+<div class="metric"><b>Security Checks</b><span>✓</span></div>
+<div class="metric"><b>Preventive Maintenance</b><span>✓</span></div>
+<div class="metric"><b>Data Backup Assistance</b><span>✓</span></div>
+</div>
+</section>
+
+<section id="services">
+<div class="section-head"><h2>Our IT Services</h2><p>Select the services your organization needs. You can combine multiple services and request a customized quotation.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">💻</div><h3>Computer Support</h3><p>Diagnosis, repairs, software installation, optimization, printer support and preventive maintenance.</p><span class="service-price">Available on request</span></div>
+<div class="card"><div class="icon">🌐</div><h3>Networking</h3><p>LAN, Wi-Fi, routers, switches, IP configuration, network troubleshooting and connectivity support.</p><span class="service-price">Available on request</span></div>
+<div class="card"><div class="icon">🛡️</div><h3>Cybersecurity</h3><p>Endpoint protection, security checks, access controls, malware assistance and security awareness.</p><span class="service-price">Available on request</span></div>
+<div class="card"><div class="icon">💾</div><h3>Backup & Data Protection</h3><p>Backup planning, configuration assistance, verification and recovery preparation.</p><span class="service-price">Available on request</span></div>
+<div class="card"><div class="icon">🖨️</div><h3>Printer & Peripheral Support</h3><p>Printer, scanner and other office peripheral installation, configuration and troubleshooting.</p><span class="service-price">Available on request</span></div>
+<div class="card"><div class="icon">📊</div><h3>IT Asset Management</h3><p>Equipment registers, maintenance history, asset reviews and upgrade recommendations.</p><span class="service-price">Available on request</span></div>
+<div class="card"><div class="icon">📹</div><h3>Security Surveillance & Monitoring Installation</h3><p>Installation and setup of CCTV cameras, recording systems and monitoring solutions to help organizations oversee and protect their premises.</p><span class="service-price">Available on request</span></div>
+<div class="card"><div class="icon">📈</div><h3>Excel Data Analysis</h3><p>Excel spreadsheet cleaning, data organization, formulas, charts, pivot tables, reports and useful business insights.</p><span class="service-price">Available on request</span></div>
+</div>
+</section>
+
+<section class="darksec" id="packages">
+<div class="section-head"><h2>2026 Support Packages</h2><p>Choose a starting package and customize it with additional services.</p></div>
+<div class="grid">
+<div class="card"><h3>Basic IT Support</h3><p>General computer troubleshooting, software support, printer support, basic networking, antivirus assistance, remote support and scheduled maintenance.</p><button class="btn" onclick="choosePackage('Basic IT Support')">Choose Basic</button></div>
+<div class="card"><h3>Standard IT Support & Security</h3><p>Basic services plus preventive maintenance, network support, security checks, backup assistance, priority support and scheduled on-site visits.</p><button class="btn" onclick="choosePackage('Standard IT Support & Security')">Choose Standard</button></div>
+<div class="card"><h3>Comprehensive IT & Cybersecurity</h3><p>Comprehensive IT support, regular on-site support, cybersecurity checks, backup monitoring, asset documentation, security awareness and priority incident response.</p><button class="btn" onclick="choosePackage('Comprehensive IT & Cybersecurity')">Choose Comprehensive</button></div>
+</div>
+</section>
+
+<section id="tools">
+<div class="section-head"><h2>Client Service Builder</h2><p>Select your requirements and submit a structured request. The website calculates an indicative estimate; final pricing is confirmed after assessment.</p></div>
+<div class="tool-grid">
+<div class="tool">
+<form id="quoteForm" onsubmit="buildQuote(event)">
+<div class="formgrid">
+<div class="full"><label>Organization / Client Name<input id="org" required></label></div>
+<div><label>Contact Name<input id="name" required></label></div>
+<div><label>Phone<input id="phone" required></label></div>
+<div><label>Email<input id="email" type="email"></label></div>
+<div><label>Number of Computers<input id="pcs" type="number" min="1" value="5"></label></div>
+<div><label>Support Frequency<select id="freq"><option>Monthly</option><option>Quarterly</option><option>On-demand</option></select></label></div>
+<div class="full"><label>Choose Services</label>
+<label><input type="checkbox" name="svc" value="Computer Support" data-fee="15000"> Computer Support</label><br>
+<label><input type="checkbox" name="svc" value="Networking" data-fee="20000"> Networking</label><br>
+<label><input type="checkbox" name="svc" value="Cybersecurity" data-fee="25000"> Cybersecurity</label><br>
+<label><input type="checkbox" name="svc" value="Backup & Data Protection" data-fee="15000"> Backup & Data Protection</label><br>
+<label><input type="checkbox" name="svc" value="IT Asset Management" data-fee="10000"> IT Asset Management</label><br>
+<label><input type="checkbox" name="svc" value="Printer & Peripheral Support" data-fee="10000"> Printer & Peripheral Support</label><br>
+<label><input type="checkbox" name="svc" value="Security Surveillance & Monitoring Installation" data-fee="0"> Security Surveillance & Monitoring Installation</label><br>
+<label><input type="checkbox" name="svc" value="Excel Data Analysis" data-fee="0"> Excel Data Analysis</label>
+</div>
+<div class="full"><label>Additional Requirements<textarea id="notes" placeholder="Tell us about your network, computers, surveillance installation, Excel data analysis or other requirements..."></textarea></label></div>
+<div class="full"><button class="btn" type="submit">Calculate & Prepare Request</button></div>
+</div>
+</form>
+<div class="result" id="quoteResult"></div>
+</div>
+<div class="quote">
+<h3>Indicative Service Estimate</h3>
+<p>This is a planning estimate, not a final invoice.</p>
+<div class="quote-total" id="total">₦0</div>
+<div id="summary">Select services to generate an estimate.</div>
+<hr style="border-color:#ffffff30;margin:25px 0">
+<small>Final pricing may depend on site assessment, equipment count, network complexity, replacement parts, software licenses and third-party services.</small>
+</div>
+</div>
+</section>
+
+<section id="security" class="darksec">
+<div class="section-head"><h2>Quick Cybersecurity Check</h2><p>Answer a few questions to identify areas that may need attention. This is an awareness tool, not a formal penetration test or security audit.</p></div>
+<div class="tool" style="max-width:850px;margin:auto;color:#172033">
+<div id="quiz"></div>
+<div class="progress"><i id="bar"></i></div>
+<button class="btn" style="margin-top:20px" onclick="runSecurity()">Generate Security Summary</button>
+<div class="result" id="securityResult"></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="section-head"><h2>Request IT Support</h2><p>Submit a support request and keep your issue organized.</p></div>
+<div class="tool" style="max-width:900px;margin:auto">
+<form onsubmit="submitTicket(event)">
+<div class="formgrid">
+<div><label>Client / Organization<input id="ticketOrg" required></label></div>
+<div><label>Contact Phone<input id="ticketPhone" required></label></div>
+<div><label>Issue Category<select id="category"><option>Computer Problem</option><option>Network Problem</option><option>Cybersecurity Concern</option><option>Printer / Peripheral</option><option>Backup / Data</option><option>Other</option></select></label></div>
+<div><label>Priority<select id="priority"><option>Low</option><option>Medium</option><option>High</option><option>Critical</option></select></label></div>
+<div class="full"><label>Describe the Problem<textarea id="issue" required></textarea></label></div>
+<div class="full"><button class="btn" type="submit">Submit Support Request</button></div>
+</div>
+</form>
+<div class="result" id="ticketResult"></div>
+</div>
+</section>
+
+
+<section id="dashboard" style="background:#f0f5fc">
+<div class="section-head"><span class="badge">CLIENT EXPERIENCE</span><h2>Support, made transparent.</h2><p>Every request gets a reference number. Keep your details handy and our team can help you follow up through WhatsApp.</p></div>
+<div class="grid" style="max-width:1000px;margin:auto">
+<div class="card"><div class="icon">🎫</div><h3>Ticket Tracking</h3><p>Use the reference generated after submitting a ticket to follow up with our support team.</p><a class="btn alt" href="#contact">Create a ticket</a></div>
+<div class="card"><div class="icon">📊</div><h3>Service Planning</h3><p>Build a service request, review your indicative estimate and discuss a tailored support plan.</p><a class="btn alt" href="#tools">Build a plan</a></div>
+<div class="card"><div class="icon">🔐</div><h3>Security First</h3><p>Run the quick checklist and identify practical areas to improve your organization's security.</p><a class="btn alt" href="#security">Check security</a></div>
+</div></section>
+
+<section id="faq">
+<div class="section-head"><h2>Frequently Asked Questions</h2><p>Important information before engaging our services.</p></div>
+<div class="faq">
+<details><summary>Do you provide on-site support?</summary><p>Yes. On-site support can be included depending on the selected package and service requirements.</p></details>
+<details><summary>Can I select only cybersecurity services?</summary><p>Yes. Services can be selected individually or combined into a customized support plan.</p></details>
+<details><summary>Is the quote generated by the website final?</summary><p>No. It is an indicative planning estimate. Final pricing is confirmed after reviewing the actual scope, equipment and site requirements.</p></details>
+<details><summary>What is your critical-support response target?</summary><p>The proposed SLA target for a critical issue is commencement of technical attention within 2–4 hours, subject to the agreed contract and circumstances.</p></details>
+<details><summary>Do you replace faulty computer parts?</summary><p>Yes, replacement can be arranged, but hardware and other third-party costs are normally quoted separately.</p></details>
+</div>
+</section>
+</main>
+
+<a class="float" href="https://wa.me/2348155575918" target="_blank">WhatsApp Us</a>
+
+<footer>
+<div class="footergrid">
+<div><img src="waltz-logo.svg" alt="Waltz Technology logo" style="width:54px;height:54px;margin-bottom:12px"><div class="footer-title">WALTZ TECHNOLOGY</div><p>IT Support | Computer Maintenance | Networking | Cybersecurity | Data Protection</p><p>Reliable Technology. Professional Support.</p></div>
+<div><div class="footer-title">Contact</div><p>08155575918<br>08100734919<br>waltztech.com.ng</p></div>
+<div><div class="footer-title">2026 Service Portal</div><p>Request Support<br>Build a Service Plan<br>Cybersecurity Check<br>IT Maintenance</p></div>
+</div>
+<div class="copy">© 2026 Waltz Technology. All rights reserved.</div>
+</footer>
+
+<script>
+const quizData=[
+["Are operating systems and applications regularly updated?",false],
+["Is antivirus/endpoint protection installed and active?",false],
+["Are important business files backed up?",false],
+["Do staff receive phishing/security awareness guidance?",false],
+["Are strong passwords and appropriate access controls used?",false],
+["Is Wi-Fi/router security reviewed regularly?",false],
+["Are unused accounts and access privileges reviewed?",false],
+["Is there a documented response process for security incidents?",false]
+];
+const quiz=document.getElementById("quiz");
+quizData.forEach((q,i)=>quiz.innerHTML+=`<div style="padding:13px 0;border-bottom:1px solid #dbe5f0"><b>${i+1}. ${q[0]}</b><div><label><input type="radio" name="q${i}" value="yes"> Yes</label> &nbsp; <label><input type="radio" name="q${i}" value="no"> No / Not sure</label></div></div>`);
+function choosePackage(p){document.querySelectorAll('input[name="svc"]').forEach(x=>x.checked=false);document.getElementById("org").focus();document.getElementById("summary").innerHTML="<b>Selected package:</b> "+p+"<br><br>Add individual services below to build your request.";document.getElementById("tools").scrollIntoView({behavior:"smooth"});}
+function naira(n){return "₦"+n.toLocaleString("en-NG")}
+function buildQuote(e){
+ e.preventDefault();let services=[...document.querySelectorAll('input[name="svc"]:checked')];let pcs=Math.max(1,+document.getElementById("pcs").value||1);
+ let base=services.reduce((s,x)=>s+(+x.dataset.fee||0),0);let equipment=Math.max(0,pcs-5)*2000;let total=base+equipment;
+ document.getElementById("total").textContent=naira(total);
+ document.getElementById("summary").innerHTML=(services.length?services.map(x=>"✓ "+x.value).join("<br>"):"No service selected")+"<br><br><b>Computers:</b> "+pcs+"<br><b>Frequency:</b> "+document.getElementById("freq").value;
+ document.getElementById("quoteResult").style.display="block";document.getElementById("quoteResult").innerHTML="Your request has been prepared. Call or WhatsApp Waltz Technology to confirm scope and pricing.";
+ localStorage.setItem("waltzQuote",JSON.stringify({org:document.getElementById("org").value,services:services.map(x=>x.value),estimate:total,date:new Date().toISOString()}));
+}
+function runSecurity(){
+ let yes=0;quizData.forEach((_,i)=>{if(document.querySelector(`input[name="q${i}"][value="yes"]:checked`))yes++});
+ let pct=Math.round(yes/quizData.length*100), msg=pct>=80?"Most checklist controls are marked in place. Continue with regular reviews.":pct>=50?"Several controls are marked in place, but some areas deserve attention.":"Several basic controls may need attention. Consider a structured IT/security assessment.";
+ let r=document.getElementById("securityResult");r.style.display="block";r.innerHTML="<b>Checklist result: "+pct+"%</b><br>"+msg+"<br><br><a href='#contact' class='btn'>Request a Security Review</a>";
+ document.getElementById("bar").style.width=pct+"%";
+}
+function submitTicket(e){
+ e.preventDefault();let id="WT-"+Date.now().toString().slice(-7);let ticket={id,org:ticketOrg.value,phone:ticketPhone.value,category:category.value,priority:priority.value,issue:issue.value,date:new Date().toLocaleString()};
+ localStorage.setItem("waltzTicket_"+id,JSON.stringify(ticket));
+ let r=document.getElementById("ticketResult");r.style.display="block";r.innerHTML="<b>Support request received.</b><br>Reference: <b>"+id+"</b><br>Please keep this reference for follow-up.<br><br><a class='btn' href='https://wa.me/2348155575918?text=Support%20Reference%20"+id+"' target='_blank'>Follow Up on WhatsApp</a>";
+ e.target.reset();
+}
+</script>
+</body>
+</html>
